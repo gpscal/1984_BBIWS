@@ -1,0 +1,18 @@
+
+
+.env
+
+# Directories
+
+.venv
+venv/
+
+video_storage/
+
+
+# IDK
+
+__pycache__ 
+
+
+

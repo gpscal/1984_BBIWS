@@ -1,0 +1,20 @@
+[Unit]
+Description=Camera Monitor Security System
+After=network.target
+
+[Service]
+Type=simple
+User=cal
+Group=video
+WorkingDirectory=/home/cal/WebCam_Survelliance/monitor_system
+ExecStart=/bin/bash /home/cal/WebCam_Survelliance/monitor_system/run_monitor.sh
+Restart=always
+RestartSec=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=camera-monitor
+
+[Install]
+WantedBy=multi-user.target
